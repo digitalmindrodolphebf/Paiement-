@@ -1,0 +1,206 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Détails Pack Prompts</title>
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;600;700&display=swap" rel="stylesheet">
+  <style>
+    *{margin:0;padding:0;box-sizing:border-box;}
+    body {
+      font-family:'Poppins',sans-serif;
+      background:linear-gradient(180deg,#0f1224,#050611);
+      color:#eaeaea;
+    }
+    a{text-decoration:none;color:inherit;}
+
+    header {
+      background:rgba(17,20,39,0.9);
+      backdrop-filter:blur(12px);
+      padding:15px 25px;
+      display:flex;justify-content:space-between;align-items:center;
+      border-bottom:1px solid rgba(255,255,255,0.1);
+    }
+    header h1 {
+      font-size:1.6rem;font-weight:700;
+      background:linear-gradient(90deg,#00ff84,#00ccff);
+      -webkit-background-clip:text;
+      -webkit-text-fill-color:transparent;
+    }
+
+    .hero{text-align:center;padding:40px 20px 20px;}
+    .hero h2 {
+      font-size:2.6rem;font-weight:700;
+      background:linear-gradient(90deg,#00ff84,#00ccff);
+      -webkit-background-clip:text;
+      -webkit-text-fill-color:transparent;
+      margin-bottom:20px;
+    }
+    .hero p {color:#bbb;font-size:1.15rem;max-width:750px;margin:auto;line-height:1.6;}
+
+    /* Section détails */
+    #detailsPage {
+      max-width:900px;
+      margin:30px auto;
+      background:rgba(255,255,255,0.05);
+      border:1px solid rgba(255,255,255,0.1);
+      padding:30px;
+      border-radius:18px;
+      box-shadow:0 12px 25px rgba(0,0,0,0.5);
+      animation:fadeIn .5s ease;
+      text-align:center;
+    }
+    #detailsPage h3 {
+      font-size:1.8rem;
+      background:linear-gradient(90deg,#00ff84,#00ccff);
+      -webkit-background-clip:text;
+      -webkit-text-fill-color:transparent;
+      margin-bottom:15px;
+      text-align:center;
+    }
+    #detailsPage p {
+      color:#ccc;
+      line-height:1.6;
+      margin-bottom:20px;
+      font-size:1rem;
+      text-align:left;
+    }
+    .category {
+      background:rgba(255,255,255,0.04);
+      border:1px solid rgba(255,255,255,0.1);
+      border-radius:12px;
+      padding:20px;
+      margin:15px 0;
+      text-align:left;
+    }
+    .category h4 {
+      color:#00ff84;
+      margin-bottom:10px;
+    }
+    @keyframes fadeIn {from{opacity:0}to{opacity:1}}
+
+    /* Style pour l'image du document */
+     .doc-image {
+  width: 100%;            
+  /* responsive */
+  max-width: 350px;       /* largeur maximale réduite */
+  height: auto;           /* conserve les proportions */
+  margin: 20px auto;      /* centre et espace */
+  border-radius: 20px;    /* bords arrondis */
+  box-shadow: 0 0 20px rgba(0,255,132,0.4);
+  border: 2px solid rgba(255,255,255,0.1);
+  display: block;         /* pour centrer */
+}
+  </style>
+</head>
+<body>
+
+  <header>
+    <h1>Pack 110 Prompts Pro</h1>
+  </header>
+
+  <section class="hero">
+    <h2>Bienvenue</h2>
+    <p>Découvrez directement les détails du pack ci-dessous.</p>
+  </section>
+
+
+  <!-- Page des détails affichée directement -->
+  <section id="detailsPage">
+    <h3>📜 Introduction</h3>
+    <p>Voici comment utiliser efficacement ces prompts pour transformer vos visuels produits en images professionnelles de haute qualité.</p>
+
+    <!-- 🖼️ Ici tu mets la photo du document -->
+       <img src="https://upload.wikimedia.org/wikipedia/commons/a/aa/Rolpto.png" alt="Logo Mon Entreprise">
+
+    <div class="category">
+      <h4>Catégorie 1 : Prompts Universels</h4>
+      <p>Des prompts adaptés à tout type de produit, quel que soit le secteur.</p>
+    </div>
+    <div class="category">
+      <h4>Catégorie 2 : Produits Cosmétiques</h4>
+      <p>Des prompts spécifiques pour les produits cosmétiques, parfums et soins.</p>
+    </div>
+    <div class="category">
+      <h4>Catégorie 3 : Accessoires & Mode</h4>
+      <p>Des prompts dédiés aux vêtements, chaussures, montres, bijoux.</p>
+    </div>
+  </section>
+  
+  <section class="pack-section">
+  <div class="pack-card">
+    <h2 class="pack-title"> Pack Prompts Premium</h2>
+    <ul class="pack-info">
+      <li><strong>Nombre de pages :</strong> 19</li>
+      <li><strong>Nombre de prompts :</strong> 110</li>
+      <li><strong>Prix :</strong> 5000 F CFA</li>
+    </ul>
+    <p class="pack-note"><em>≈ 9 USD, et 77 179 GNF</em></p>
+    <a href="https://humqrdbc.mychariow.com/prd_3dh7cv/checkout" class="pack-button">✨ Obtenir le Pack ici ✨</a>
+  </div>
+</section>
+
+<style>
+  .pack-section {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    padding: 40px 20px;
+  }
+
+  .pack-card {
+    background: linear-gradient(145deg, #0f2027, #203a43, #2c5364);
+    color: #fff;
+    max-width: 350px;
+    width: 100%;
+    border-radius: 20px;
+    padding: 25px;
+    box-shadow: 0 0 25px rgba(0, 255, 132, 0.4);
+    text-align: center;
+  }
+
+  .pack-title {
+    font-size: 1.5rem;
+    margin-bottom: 20px;
+    color: #00ff84;
+  }
+
+  .pack-info {
+    list-style: none;
+    padding: 0;
+    margin: 0 0 15px;
+    font-size: 1rem;
+  }
+
+  .pack-info li {
+    margin: 8px 0;
+  }
+
+  .pack-note {
+    font-size: 0.8rem;
+    color: #bbb;
+    margin-bottom: 20px;
+  }
+
+  .pack-button {
+    display: inline-block;
+    padding: 12px 20px;
+    background: #00ff84;
+    color: #0f2027;
+    font-weight: bold;
+    border-radius: 30px;
+    text-decoration: none;
+    transition: 0.3s ease-in-out;
+    box-shadow: 0 0 15px rgba(0, 255, 132, 0.5);
+  }
+
+  .pack-button:hover {
+    background: #0f2027;
+    color: #00ff84;
+    box-shadow: 0 0 25px rgba(0, 255, 132, 0.8);
+  }
+</style>
+
+
+</body>
+</html>
